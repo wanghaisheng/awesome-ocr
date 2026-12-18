@@ -283,6 +283,7 @@ clustering  objective.   Our  experimental  evaluations on image and text corpor
 ## Projects
 
 * [ Project Naptha :highlight, copy, search, edit and translate text in any image](https://github.com/naptha)      
+* [inkproof: local-first transcription verification with pixel-level counterfactuals and a document benchmark](https://github.com/nazeeh111/inkproof)
 
 
 ## Commercial products
