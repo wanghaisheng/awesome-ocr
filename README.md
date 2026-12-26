@@ -335,6 +335,8 @@ https://github.com/cisocrgroup
 
 * [pics for testing 测试用图片 ]() 链接: https://pan.baidu.com/s/1YkWLGrr8T7sldE4nluVMdw 提取码: zpyw 
 
+* [NeuLume OCR](https://ocr.neulume.ai/en/) - Hardcoded video subtitle OCR (SRT/WebVTT export, timestamp search) and batch image/screenshot OCR (up to 1,000 files to JSONL/XLSX), plus Batch OCR API v1, a local stdio MCP server (`uvx neulume-ocr-mcp`, 11 tools) and 7 Agent Skills. Pricing: $4.99 one-time purchase for 21,600 images or ~30 hours of video text (1fps), long-term valid, no subscription, free trial without registration. MCP & Skills: https://github.com/neulume/neulume-ocr-mcp
+
 ## Discussion and Feedback
 
 欢迎扫码加入 参与讨论分享 过期请添加个人微信 edwin_whs
